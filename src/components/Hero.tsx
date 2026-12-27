@@ -7,7 +7,7 @@ const Hero = () => {
       <div className="container grid gap-12 md:grid-cols-2">
         <div>
           <h1 className="font-display text-4xl md:text-6xl font-bold text-foreground">
-             Warm bread, baked every
+             Warm bread, baked every morning
           </h1>
           <p className="mt-6 text-lg text-muted-foreground">
             Sourdough, croissants and cakes from our family bakery in Lahore.
