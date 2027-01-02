@@ -3,31 +3,31 @@ import heroImage from '@/assets/hero-bread.jpg';
 
 const Hero = () => {
   return (
-    <section className="relative bg-background py-24">
+    <section className="relative bg-background py-24 m-0">
       <div className="container grid gap-12 md:grid-cols-2">
         <div>
-          <h1 className="font-display text-4xl md:text-6xl font-bold text-foreground">
+          <h1 className="font-display text-4xl md:text-[50px]/[1] font-black text-foreground text-left">
              Warm bread, baked every morning
           </h1>
           <p className="mt-6 text-lg text-muted-foreground">
-            Sourdough, croissants and cakes from our family bakery in Lahore.
+            Sourdough, croissants and cakes from our family bakery in Lahore..
           </p>
           <table className="w-full border-collapse text-left border border-border">
             <thead>
               <tr>
-                <th className="px-3 py-2 font-semibold bg-muted text-muted-foreground border border-border">Column 1</th>
-                <th className="px-3 py-2 font-semibold bg-muted text-muted-foreground border border-border">Column 2</th>
-                <th className="px-3 py-2 font-semibold bg-muted text-muted-foreground border border-border">Column 3</th>
+                <th className="px-3 py-2 font-semibold bg-muted border border-border">Column 1</th>
+                <th className="px-3 py-2 font-semibold bg-muted border border-border">Column 2</th>
+                <th className="px-3 py-2 font-semibold bg-muted border border-border">Column 3</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td className="px-3 py-2 border border-border"></td>
+                <td className="px-3 py-2 border border-border">&nbsp;</td>
                 <td className="px-3 py-2 border border-border"></td>
                 <td className="px-3 py-2 border border-border"></td>
               </tr>
               <tr>
-                <td className="px-3 py-2 border border-border"></td>
+                <td className="px-3 py-2 border border-border">&nbsp;</td>
                 <td className="px-3 py-2 border border-border"></td>
                 <td className="px-3 py-2 border border-border"></td>
               </tr>
